@@ -2,6 +2,10 @@
 
 Job search, with a memory. A personal tracker for applications, interview debriefs, and the patterns between them.
 
+![Applications table with stages, next steps and the upcoming interview](docs/images/applications.png)
+
+<sub>Shown with the built-in demo profile.</sub>
+
 ## Stack
 
 Vite + React + TypeScript, client-only. All data lives in `localStorage`, kept per profile. No backend and no deployment target yet — the current focus is nailing down functionality; the stack is deliberately boring and portable.
